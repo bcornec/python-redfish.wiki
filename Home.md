@@ -1,7 +1,7 @@
 # Some useful links in relationship with python-redfish
 ## Redfish
-Redfish Developer Information [Site](http://redfish.dmtf.org)
-DMTF Redfish [mockup](http://redfish.dmtf.org/redfish/v1)
-DMTF Introduction to Redfish [presentation](http://www.dmtf.org/sites/default/files/Introduction_to_Redfish_2015.pdf)
-DMTF Introduction to Redfish [webinar](https://www.brighttalk.com/webcast/9077/156709)
-Redfish Data Model Deep Dive [webinar](https://www.brighttalk.com/webcast/9077/163783)
+* Redfish Developer Information [Site](http://redfish.dmtf.org)
+* DMTF Redfish [mockup](http://redfish.dmtf.org/redfish/v1)
+* DMTF Introduction to Redfish [presentation](http://www.dmtf.org/sites/default/files/Introduction_to_Redfish_2015.pdf)
+* DMTF Introduction to Redfish [webinar](https://www.brighttalk.com/webcast/9077/156709)
+* Redfish Data Model Deep Dive [webinar](https://www.brighttalk.com/webcast/9077/163783)

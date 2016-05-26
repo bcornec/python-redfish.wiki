@@ -8,3 +8,6 @@
 
 ## OpenStack
  * [pyghmi](https://github.com/openstack/pyghmi)
+
+## Ironic
+ * [Ironic stand alone](https://github.com/jriguera/ansible-ironic-standalone/wiki/Using-Ironic-client-with-pxe_ipmitool-driver)

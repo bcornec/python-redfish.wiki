@@ -11,3 +11,5 @@
 
 ## Ironic
  * [Ironic stand alone](https://github.com/jriguera/ansible-ironic-standalone/wiki/Using-Ironic-client-with-pxe_ipmitool-driver)
+ * [IPA github](https://github.com/openstack/ironic-python-agent)
+ * [Building IPA iso](http://docs.openstack.org/developer/ironic-python-agent/#image-builders)

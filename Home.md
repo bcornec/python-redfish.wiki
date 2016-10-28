@@ -14,3 +14,4 @@
  * [IPA github](https://github.com/openstack/ironic-python-agent)
  * [Building IPA iso](http://docs.openstack.org/developer/ironic-python-agent/#image-builders)
  * [Automatic inventory in Bifrost](https://github.com/openstack/bifrost/blob/master/bifrost/inventory.py#L394)
+ * Blog article on [driver creation](https://leadwithoutatitle.wordpress.com/2015/04/11/how-to-implement-openstack-ironic-driver/)
